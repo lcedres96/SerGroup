@@ -616,6 +616,8 @@ p { margin: 0 0 1em; }
   .course-features { grid-template-columns: 1fr; }
 }
 @media (max-width: 979px) {
+  /* Móvil: más aire arriba para que el círculo del logo no se recorte */
+  .header-wrap { padding-top: 24px; }
   .header-inner { justify-content: space-between; }
   .nav-side { display: none; }
   .nav-toggle { display: flex; }
@@ -628,7 +630,7 @@ p { margin: 0 0 1em; }
   .mobile-nav.mobile-open .nav-link { padding: 14px 10px; }
 }
 @media (max-width: 620px) {
-  .header-wrap { padding: 10px 12px 0; top: 10px; }
+  .header-wrap { padding: 28px 12px 0; top: 10px; }
   .card { border-radius: 26px; }
   .stats-card .card-inner { grid-template-columns: repeat(2, 1fr); }
   .stat-item:nth-child(2) { border-right: none; }
