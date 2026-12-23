@@ -1,0 +1,19 @@
+# Redirecciones 301 de las URLs del sitio anterior (Hostinger AI Builder) a sus
+# equivalentes actuales. El mapeo sale del menú del sitio anterior: cada URL vieja
+# con su nombre en el menú. Anclado con ^...$ para no capturar otras rutas.
+<IfModule mod_alias.c>
+  RedirectMatch 301 ^/quienes-somos-consultoria/?$ https://sergroup.com.ar/nosotros.html
+  RedirectMatch 301 ^/consultoriamarketing/?$ https://sergroup.com.ar/servicios-marketing.html
+  RedirectMatch 301 ^/calidad/?$ https://sergroup.com.ar/servicios-calidad.html
+  RedirectMatch 301 ^/inocuidad/?$ https://sergroup.com.ar/servicios-inocuidad.html
+  RedirectMatch 301 ^/sustentabilidad-ambiente/?$ https://sergroup.com.ar/servicios-sustentabilidad.html
+  RedirectMatch 301 ^/management/?$ https://sergroup.com.ar/servicios-management.html
+  RedirectMatch 301 ^/procesos/?$ https://sergroup.com.ar/servicios-procesos.html
+  RedirectMatch 301 ^/capacitaciones/?$ https://sergroup.com.ar/capacitaciones.html
+  RedirectMatch 301 ^/curso-pcqi/?$ https://sergroup.com.ar/capacitaciones-pcqi.html
+  RedirectMatch 301 ^/marketing-and-branding-capacitaciones/?$ https://sergroup.com.ar/capacitaciones-marketing-branding.html
+  RedirectMatch 301 ^/calidad-e-inocuidad/?$ https://sergroup.com.ar/capacitaciones-calidad-e-inocuidad.html
+  RedirectMatch 301 ^/sustentabilidad/?$ https://sergroup.com.ar/capacitaciones-sustentabilidad.html
+  RedirectMatch 301 ^/management-capacitaciones/?$ https://sergroup.com.ar/capacitaciones-management.html
+  RedirectMatch 301 ^/contacto-consultoria-/?$ https://sergroup.com.ar/contacto.html
+</IfModule>

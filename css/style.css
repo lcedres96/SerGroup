@@ -548,6 +548,9 @@ p { margin: 0 0 1em; }
 .footer-nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .footer-nav a { font-family: var(--font-heading); font-size: 0.88rem; color: rgba(255,255,255,0.6); }
 .footer-nav a:hover { color: var(--green); }
+.footer-credit::before { content: "·"; margin: 0 0.5em 0 0.25em; }
+.footer-credit a { color: rgba(255,255,255,0.6); text-decoration: underline; text-underline-offset: 2px; }
+.footer-credit a:hover { color: var(--green); }
 .footer-bottom { max-width: var(--shell-w); margin: 16px auto 0; font-size: 0.8rem; color: rgba(255,255,255,0.4); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 
 /* ---------- responsive ---------- */
