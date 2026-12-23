@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=410f300f">
 </head>
 <body>
 
@@ -24,16 +24,10 @@
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <nav class="nav-side nav-left">
-        <a href="index.html" class="nav-link">Inicio</a>
         <a href="nosotros.html" class="nav-link">Nosotros</a>
         <a href="servicios.html" class="nav-link">Servicios</a>
-      </nav>
-      <a href="index.html" class="logo" aria-label="SER Group — inicio">
-        <img src="assets/img/logo-ser.png" alt="SER Group">
-      </a>
-      <nav class="nav-side nav-right">
         <div class="nav-item-dropdown">
-          <a href="capacitaciones.html" class="nav-link active">Capacitaciones</a>
+          <a href="capacitaciones.html" class="nav-link active" aria-current="page">Capacitaciones</a>
           <button class="nav-caret-btn" aria-expanded="false" aria-label="Ver cursos destacados">
             <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
           </button>
@@ -60,8 +54,15 @@
             </a>
           </div>
         </div>
+      </nav>
+      <a href="index.html" class="logo" aria-label="SER Group — inicio">
+        <img src="assets/img/logo-ser.png" alt="SER Group">
+      </a>
+      <nav class="nav-side nav-right">
         <a href="ser-informa.html" class="nav-link">SER Informa</a>
         <a href="contacto.html" class="nav-link">Contacto</a>
+        <a href="https://www.instagram.com/sergroup.com.ar/" class="nav-social" target="_blank" rel="noopener" aria-label="Instagram de SER Group (se abre en una pestaña nueva)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
+        <a href="https://www.linkedin.com/company/sergroup-ar/" class="nav-social" target="_blank" rel="noopener" aria-label="LinkedIn de SER Group (se abre en una pestaña nueva)"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.36h-4v-4.75c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.84h-4z"/></svg></a>
       </nav>
       <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -73,7 +74,7 @@
       <a href="servicios.html" class="nav-link">Servicios</a>
       <div class="mobile-nav-item">
         <div class="mobile-nav-row">
-          <a href="capacitaciones.html" class="nav-link active">Capacitaciones</a>
+          <a href="capacitaciones.html" class="nav-link active" aria-current="page">Capacitaciones</a>
           <button class="nav-caret-btn" aria-expanded="false" aria-label="Ver cursos destacados">
             <svg class="nav-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
           </button>
@@ -89,6 +90,10 @@
       </div>
       <a href="ser-informa.html" class="nav-link">SER Informa</a>
       <a href="contacto.html" class="nav-link">Contacto</a>
+      <div class="mobile-nav-social">
+        <a href="https://www.instagram.com/sergroup.com.ar/" target="_blank" rel="noopener" aria-label="Instagram de SER Group (se abre en una pestaña nueva)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg><span>Instagram</span></a>
+        <a href="https://www.linkedin.com/company/sergroup-ar/" target="_blank" rel="noopener" aria-label="LinkedIn de SER Group (se abre en una pestaña nueva)"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.36h-4v-4.75c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.84h-4z"/></svg><span>LinkedIn</span></a>
+      </div>
     </nav>
   </header>
 </div>
@@ -176,10 +181,14 @@
   </div>
   <div class="footer-bottom">
     <span>© <span id="year"></span> SER Group. Todos los derechos reservados. <span class="footer-credit">Desarrollado por <a href="https://vetro.ar" target="_blank" rel="noopener">Vetro</a></span></span>
-    <a href="mailto:contacto@sergroup.com.ar">contacto@sergroup.com.ar</a>
+    <span class="footer-contact">
+      <a href="https://www.instagram.com/sergroup.com.ar/" target="_blank" rel="noopener" aria-label="Instagram de SER Group (se abre en una pestaña nueva)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg><span>Instagram</span></a>
+      <a href="https://www.linkedin.com/company/sergroup-ar/" target="_blank" rel="noopener" aria-label="LinkedIn de SER Group (se abre en una pestaña nueva)"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.36h-4v-4.75c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.84h-4z"/></svg><span>LinkedIn</span></a>
+      <a href="mailto:contacto@sergroup.com.ar">contacto@sergroup.com.ar</a>
+    </span>
   </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=af35c5af"></script>
 </body>
 </html>

@@ -144,6 +144,14 @@ p { margin: 0 0 1em; }
   box-shadow: 0 16px 30px -12px rgba(0,0,0,0.4), 0 4px 10px -4px rgba(0,0,0,0.15);
 }
 .logo img { height: 32px; width: auto; }
+/* Inicio: el logo funciona como indicador de página activa */
+.logo--home { background: var(--green); }
+.logo--home img { filter: brightness(0) invert(1); }
+/* Foco visible para navegación con teclado */
+.logo:focus-visible, .nav-link:focus-visible, .nav-caret-btn:focus-visible, .nav-toggle:focus-visible,
+.mobile-nav-sublink:focus-visible, .mobile-nav-social a:focus-visible, .nav-dropdown-link:focus-visible {
+  outline: 2px solid var(--green-deep); outline-offset: 2px;
+}
 
 .nav-side { display: flex; align-items: center; gap: 4px; flex: 1 1 0; }
 .nav-left { justify-content: flex-end; }
@@ -154,6 +162,17 @@ p { margin: 0 0 1em; }
   transition: background 0.2s ease, color 0.2s ease;
 }
 .nav-link:hover, .nav-link.active { background: var(--black); color: var(--white); }
+/* Redes en la barra (derecha): íconos circulares, no cambian el alto de la barra */
+.nav-social {
+  flex: none; display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 50%; color: var(--black);
+  border: 1px solid rgba(20,20,20,0.18); transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+/* Equilibrio: mismo espaciado de textos en ambos lados; las redes forman un grupo separado */
+.nav-link + .nav-social { margin-left: 40px; }
+.nav-social + .nav-social { margin-left: 4px; }
+.nav-social:hover { background: var(--black); color: var(--white); border-color: var(--black); }
+.nav-social:focus-visible { outline: 2px solid var(--green-deep); outline-offset: 2px; }
 
 .nav-toggle { display: none; flex-direction: column; gap: 5px; background: none; border: none; padding: 8px; }
 .nav-toggle span { width: 22px; height: 2px; background: var(--black); border-radius: 2px; transition: transform 0.25s ease, opacity 0.25s ease; }
@@ -530,6 +549,9 @@ p { margin: 0 0 1em; }
 .mobile-nav-item.open .nav-caret { transform: rotate(180deg); }
 .mobile-nav-sublink { padding: 11px 10px; border-radius: 10px; font-family: var(--font-heading); font-weight: 600; font-size: 0.86rem; color: var(--ink-dim); }
 .mobile-nav-sublink--all { color: var(--terracota); }
+.mobile-nav-social { display: flex; gap: 10px; padding: 12px 10px 2px; margin-top: 6px; border-top: 1px solid rgba(20,20,20,0.1); }
+.mobile-nav-social a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 100px; border: 1px solid rgba(20,20,20,0.18); font-family: var(--font-heading); font-weight: 600; font-size: 0.88rem; color: var(--black); }
+.mobile-nav-social a:hover { background: var(--black); color: var(--white); }
 
 /* ===========================================================
    Página de curso: template reutilizable (ej. capacitaciones-pcqi.html)
@@ -566,6 +588,11 @@ p { margin: 0 0 1em; }
 .footer-credit::before { content: "·"; margin: 0 0.5em 0 0.25em; }
 .footer-credit a { color: rgba(255,255,255,0.6); text-decoration: underline; text-underline-offset: 2px; }
 .footer-credit a:hover { color: var(--green); }
+.footer-contact { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; }
+.footer-contact a { display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-heading); font-size: 0.9rem; color: rgba(255,255,255,0.85); }
+.footer-contact a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 4px; }
+.footer-contact a:hover { color: var(--green); }
+.footer-contact svg { flex: none; width: 17px; height: 17px; }
 .footer-bottom { max-width: var(--shell-w); margin: 16px auto 0; font-size: 0.8rem; color: rgba(255,255,255,0.4); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 
 /* ---------- responsive ---------- */
@@ -588,7 +615,7 @@ p { margin: 0 0 1em; }
   .page-hero-inner { padding: 70px 28px 40px; }
   .course-features { grid-template-columns: 1fr; }
 }
-@media (max-width: 859px) {
+@media (max-width: 979px) {
   .header-inner { justify-content: space-between; }
   .nav-side { display: none; }
   .nav-toggle { display: flex; }
