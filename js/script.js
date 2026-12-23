@@ -79,6 +79,11 @@
     if (!servicesVisual) return;
     servicesVisual.querySelector(".sv-num").textContent = item.getAttribute("data-num");
     servicesVisual.querySelector(".sv-title").textContent = item.getAttribute("data-title");
+    // Foto ilustrativa del servicio abierto (si no hay foto, queda el degradé verde)
+    var num = item.getAttribute("data-num");
+    servicesVisual.querySelectorAll(".sv-photo").forEach(function (img) {
+      img.classList.toggle("is-active", img.getAttribute("data-num") === num);
+    });
   });
 
   // ---- capacitaciones.html: acordeón simple ----
